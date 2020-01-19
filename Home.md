@@ -25,7 +25,7 @@ The methods under the XCore domain name are presented as extension methods, so y
 The methods under the XExpres domain name are all general expression methods presented as static methods, so you can use them only by introducing them.
 ### 5. How to use XPlus
 The methods under the XPlus domain name are all static methods, so you only need to introduce them to use them.
-### 5. How to use FluentHttp
+### 6. How to use FluentHttp
 ``` c#          
 var data = HttpMultiClient.HttpMulti
    .InitCookieContainer()
