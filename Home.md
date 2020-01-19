@@ -1,1 +1,1 @@
-Welcome to the XExten wiki!
+# Get started quickly！
