@@ -1,4 +1,4 @@
-## # Get started quickly！
+## Get started quickly！
 
 ### 1. How to get?
 ***
